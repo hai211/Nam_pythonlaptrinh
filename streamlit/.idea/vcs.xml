@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/AI_Python" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/AI_Python/gemini" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/pandas/project1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section3" vcs="Git" />
+  </component>
+</project>
